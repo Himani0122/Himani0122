@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,100:1D3557&height=180&section=header&text=Himani%20Singh&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEER&descSize=16&descAlignY=68&descColor=8AB4F8" width="100%" />
+<img src="./profile-banner.png" width="100%" alt="Himani Singh - Software Engineer"/>
 
 <br/>
 
@@ -51,8 +51,6 @@ I believe in learning by building, experimenting with new ideas and contributing
 
 **04** — Open Source Development
 
-<br/>
-
 </td>
 </tr>
 </table>
@@ -95,11 +93,11 @@ I believe in learning by building, experimenting with new ideas and contributing
 
 ### 🏦 SmartSure
 
-Insurance Management System
+**Insurance Management System**
 
 A collaborative microservices-based project exploring policy management, claims processing and distributed communication.
 
-**Java · Spring Boot · Microservices**
+`Java` · `Spring Boot` · `Microservices`
 
 </td>
 <td width="50%" valign="top">
@@ -108,7 +106,7 @@ A collaborative microservices-based project exploring policy management, claims 
 
 A document question-answering system using retrieval-augmented generation, embeddings and LLM APIs.
 
-**Python · RAG · LLMs**
+`Python` · `RAG` · `LLMs`
 
 </td>
 </tr>
@@ -119,16 +117,16 @@ A document question-answering system using retrieval-augmented generation, embed
 
 Machine learning models for launch success prediction and cost estimation.
 
-**Python · Machine Learning**
+`Python` · `Machine Learning`
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 More projects
+### 💻 Full Stack Applications
 
-Exploring different areas of software development through personal projects, experiments and collaborative work.
+Exploring application development through personal projects, experiments and collaborative work.
 
-**Building · Learning · Improving**
+`Java` · `React` · `Web Development`
 
 </td>
 </tr>
