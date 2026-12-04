@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8AB4F8&center=true&vCenter=true&width=650&lines=I+build+things.+I+break+things.+I+learn.;Exploring+Java%2C+Go+%26+TypeScript;Building+and+contributing+to+software;Always+curious.+Always+learning." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8AB4F8&center=true&vCenter=true&width=650&lines=I+build+things.+I+break+things.+I+learn.;Turning+ideas+into+reality.;Curious+mind.+Continuous+growth.;Building+with+purpose.;Always+learning.+Always+evolving." />
 
 <br/><br/>
 
@@ -31,10 +31,10 @@ Hey! I'm Himani, a software engineer who enjoys exploring technology, building t
 I believe in learning by building, experimenting with new ideas and contributing to real-world software.
 
 - 💻 Exploring different areas of software engineering
-- 🌱 Currently working with Go and TypeScript
-- ☕ Interested in Java and Spring Boot
-- ☸️ Exploring Kubernetes and cloud-native systems
-- 🤝 Contributing to open source
+- 🌱 Continuously learning and experimenting
+- ☸️ Exploring cloud-native systems and distributed technologies
+- 🤝 Contributing to open-source communities
+- ✨ Curious about ideas that make technology better
 
 </td>
 <td width="40%" valign="top">
@@ -47,7 +47,7 @@ I believe in learning by building, experimenting with new ideas and contributing
 
 **02** — Cloud Native Technologies
 
-**03** — Go & TypeScript
+**03** — Software Architecture
 
 **04** — Open Source Development
 
@@ -106,7 +106,7 @@ A collaborative microservices-based project exploring policy management, claims 
 
 ### 🤖 Document Q&A
 
-Ask questions about documents using retrieval-augmented generation, embeddings and LLM APIs.
+A document question-answering system using retrieval-augmented generation, embeddings and LLM APIs.
 
 **Python · RAG · LLMs**
 
@@ -124,11 +124,11 @@ Machine learning models for launch success prediction and cost estimation.
 </td>
 <td width="50%" valign="top">
 
-### 🛒 Full Stack Applications
+### 💻 More projects
 
-Building applications with backend services, REST APIs, databases and interactive interfaces.
+Exploring different areas of software development through personal projects, experiments and collaborative work.
 
-**Java · Spring Boot · React**
+**Building · Learning · Improving**
 
 </td>
 </tr>
